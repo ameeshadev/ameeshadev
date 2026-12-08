@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Amisha</h1>
+<h1 align="center">Hi 👋, I'm Ameesha</h1>
 
 <h3 align="center">Final Year B.Tech CSE Student | Aspiring Software Developer & Data Analyst</h3>
 
